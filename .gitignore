@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+warehouse/
+staging/*.bak
+.DS_Store

@@ -1,0 +1,4 @@
+"show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description"
+"s1,Movie,Example Movie A,,Actor A,United States,January 1, 2019,2018,PG,100 min,Action,Sample"
+"s2,TV Show,Example Show B,,Actor B,Canada,March 5, 2021,2020,TV-14,2 Seasons,Drama,Sample"
+"s3,Movie,Example Movie C,,Actor C,United Kingdom,July 7, 2022,2022,PG-13,95 min,Comedy,Sample"
